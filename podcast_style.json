@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY DUTCH",
+ "language": "Dutch",
+ "native_label": "NEDERLANDS",
+ "level": "A2",
+ "speaking": "spreekt",
+ "listening": "luistert",
+ "host1": "DAAN",
+ "host2": "SANNE",
+ "site": "velocitydutch.com",
+ "accent": [
+  255,
+  180,
+  90
+ ],
+ "accent2": [
+  235,
+  95,
+  45
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "nl"
+}
